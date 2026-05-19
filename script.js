@@ -23,3 +23,8 @@ resetDisplay.addEventListener("click", () => {
  
 // +1ボタンを押したら count を増やして countDisplay に反映する
 // リセットボタンを押したら count を 0 に戻して countDisplay に反映する
+// .env を読み込むために dotenv パッケージを使う
+require('dotenv').config()
+ 
+console.log(process.env.MY_NAME)    // → とんペディア
+console.log(process.env.MY_SECRET)  // → super-secret-value
